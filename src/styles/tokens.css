@@ -1,0 +1,104 @@
+/* Claude: variáveis de :root (cores, tipo, espaço, raios). Só o dono edita este arquivo (docs/RESPONSABILIDADES.md). */
+/* Mundo visual escolhido pelo dono em 02/11/2026: "Cavaletes de cristal" (expografia de Lina Bo Bardi no MASP).
+   Lateral grafite com o logo em metal, chão de concreto claro, painéis brancos com borda de vidro.
+   Acento: o verde da borda do vidro, só em ação principal, seleção e foco. O vermelho dos pilares fica fora
+   da tela de trabalho porque colidiria com valores negativos. Contrastes conferidos (AA): ver docs/REFORMULACAO_UIUX.md.
+   Para ajustar a identidade visual, altere apenas as variáveis de :root. */
+:root {
+  /* Escala única de neutros (n0 claro → n10 escuro): nenhum cinza avulso fora dela. */
+  --n0: #ffffff;
+  --n1: #eeefee;
+  --n2: #f5f6f6;
+  --n3: #e6e9e8;
+  --n4: #d7dcdb;
+  --n5: #b8c0be;
+  --n6: #8e9796;
+  --n7: #727a7b;
+  --n8: #5c6366;
+  --n9: #33373a;
+  --n10: #1e2022;
+
+  /* Base: concreto, papel e tinta */
+  --cor-fundo: var(--n1);
+  --cor-superficie: var(--n0);
+  --cor-superficie-2: var(--n2);
+  --cor-borda: var(--n4);
+  --cor-borda-forte: var(--n5);
+  --cor-texto: var(--n10);
+  --cor-texto-suave: var(--n8);
+  /* Acento: verde da borda do vidro (texto/ações sobre claro) */
+  --cor-primaria: #2f6f69;
+  --cor-primaria-forte: #245650;
+  --cor-primaria-suave: #e1ecea;
+  --cor-sobre-primaria: #ffffff;
+  --cor-foco: #2f6f69;
+  /* Casca: lateral grafite e topo sobre o concreto */
+  --cor-lateral: #2b2d2f;
+  --cor-lateral-texto: #d9dcdb;
+  --cor-lateral-texto-forte: #ffffff;
+  --cor-lateral-texto-suave: #a3aaa9;
+  --cor-lateral-hover: rgba(255, 255, 255, 0.06);
+  --cor-lateral-ativo: #3d4144;
+  --cor-lateral-ativo-texto: #ffffff;
+  --cor-lateral-borda: rgba(217, 220, 219, 0.28);
+  --cor-lateral-realce: #7fb8b1;
+  --cor-lateral-realce-texto: var(--n10);
+  --cor-champanhe: #7fb8b1;
+  --cor-topo: var(--cor-fundo);
+  --cor-selo-demo: rgba(127, 184, 177, 0.16);
+  --cor-selo-demo-texto: #a9d3cd;
+  /* Semântica (sempre acompanhada de texto ou sinal) */
+  --cor-positivo: #1e7a46;
+  --cor-positivo-suave: #e2f2e8;
+  --cor-negativo: #b3261e;
+  --cor-negativo-suave: #fbe7e5;
+  --cor-alerta: #8a5a00;
+  --cor-alerta-suave: #fcefcf;
+  --cor-neutro-suave: var(--n3);
+  /* Natureza da informação */
+  --cor-projecao: #5b4a9a;
+  --cor-projecao-suave: #eeeaf8;
+  --cor-estimativa: #7a5b1e;
+  --cor-estimativa-suave: #f6efe0;
+
+  /* Assinatura do mundo: o painel-cavalete (vidro em pé sobre a base de concreto) */
+  --cor-vidro-borda: #cfd8d6;
+  --cor-vidro-face: #fbfcfc; /* face do painel: um tom abaixo do branco, para o fio de luz do topo aparecer */
+  --cor-vidro-verso: #f4f8f7;
+  --cor-base-cavalete: #c9cccb;
+  --sombra-painel: inset 0 1px 0 #ffffff, 0 22px 22px -20px rgba(30, 32, 34, 0.35);
+
+  /* Forma e tipo */
+  --raio-pequeno: 4px;
+  --raio: 6px;
+  --raio-grande: 8px;
+  --raio-nav: 6px;
+  --raio-pilula: 999px;
+  --sombra-cartao: 0 1px 2px rgba(30, 32, 34, 0.05);
+  --sombra-flutuante: 0 14px 32px rgba(30, 32, 34, 0.2);
+  --fonte: 'IBM Plex Sans', 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --largura-lateral: 236px;
+  --altura-topo: 56px;
+  --largura-logo: 140px;
+  /* Escalas: use estes passos em vez de valores soltos. */
+  --esp-1: 4px;
+  --esp-2: 8px;
+  --esp-3: 12px;
+  --esp-4: 16px;
+  --esp-5: 24px;
+  --esp-6: 32px;
+  --esp-7: 48px;
+  --tipo-xs: 12px;
+  --tipo-sm: 13px;
+  --tipo-base: 14px;
+  --tipo-md: 16px;
+  --tipo-lg: 20px;
+  --tipo-xl: 24px;
+  --tipo-kpi: 28px;
+  /* Camadas e sobreposições */
+  --cor-modal-fundo: rgba(30, 32, 34, 0.5);
+  --camada-menu: 70;
+  --camada-modal: 50;
+  --largura-menu-acoes: 15rem;
+  color-scheme: light;
+}

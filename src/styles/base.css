@@ -1,0 +1,31 @@
+/* Claude: elementos HTML e foco. Só o dono edita este arquivo (docs/RESPONSABILIDADES.md). */
+* { box-sizing: border-box; }
+html { scroll-padding-top: calc(var(--altura-topo) + 12px); -webkit-text-size-adjust: 100%; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: var(--fonte);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--cor-texto);
+  background: var(--cor-fundo);
+  -webkit-tap-highlight-color: rgba(47, 111, 105, 0.15);
+}
+h1, h2, h3, h4 { margin: 0 0 0.5rem; line-height: 1.25; font-weight: 600; text-wrap: balance; }
+h1 { font-size: 1.6rem; letter-spacing: -0.01em; }
+h2 { font-size: 1.27rem; }
+h3 { font-size: 1.07rem; }
+h4 { font-size: 0.95rem; }
+p { margin: 0 0 0.5rem; text-wrap: pretty; }
+a { color: var(--cor-primaria); }
+button, input, select, textarea { font: inherit; color: inherit; }
+button, a, input, select, textarea, label { touch-action: manipulation; }
+:focus-visible { outline: 3px solid var(--cor-foco); outline-offset: 2px; }
+.num, .valor-monetario { font-variant-numeric: tabular-nums; }
+.visualmente-oculto { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Texto com cor de estado, sem pílula (a pílula fica para a exceção principal da linha). */
+.texto-alerta { color: var(--cor-alerta); }
+.texto-negativo { color: var(--cor-negativo); }
+.texto-positivo { color: var(--cor-positivo); }
+/* Superfícies do navegador no tom do mundo: caixas de seleção, cursor de texto e barras de rolagem. */
+:root { accent-color: var(--cor-primaria); caret-color: var(--cor-primaria); scrollbar-color: var(--n5) transparent; }

@@ -1,0 +1,16 @@
+/* Claude: regras de impressão. Só o dono edita este arquivo (docs/RESPONSABILIDADES.md). */
+/* ---------- Impressão ---------- */
+@media print {
+  @page { margin: 14mm; }
+  .lateral, .topo, .nao-imprimir, .abas, .pular-conteudo { display: none !important; }
+  .so-impressao { display: block; }
+  body { background: #fff; font-size: 11.5pt; }
+  .app { display: block; }
+  .pagina { padding: 0; max-width: none; }
+  .cartao, .kpi, .tabela-rolagem { break-inside: avoid; border-color: #999; }
+  .faixa-kpi { grid-template-columns: repeat(4, 1fr); }
+  .grade-4 { grid-template-columns: repeat(4, 1fr); }
+  .grade-3 { grid-template-columns: repeat(3, 1fr); }
+  .grade-2 { grid-template-columns: repeat(2, 1fr); }
+  a { color: inherit; text-decoration: none; }
+}

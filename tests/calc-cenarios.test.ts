@@ -1,0 +1,5 @@
+import { expect, it } from 'vitest';
+import { cenarioPlanoAtual, simularCenario } from '../src/domain';
+import { banco, divida, meta, orcamento } from './calc-fixtures';
+it('cenário deriva plano e explicita orçamento inviável sem alterar realizado', () => { const db = banco(); orcamento(db); db.dividas.push(divida()); db.metas.push(meta({ aportePlanejadoMensal: 150000 })); const antes = structuredClone(db), c = cenarioPlanoAtual(db, 'c', '2026-11-01'); const r = simularCenario(db, { ...c, horizonteMeses: 2 }, '2026-11-01'); expect(r.restricao).toEqual({ recursos: 300000, destinacoes: 350000, diferenca: -50000, excede: true }); expect(r.meses).toHaveLength(2); expect(r.metas[0].saldoFinal).toBe(300000); expect(r.premissas.join(' ')).toContain('0%'); expect(db).toEqual(antes); });
+it('cenário mantém renda desconhecida como null', () => { const db = banco(); const c = cenarioPlanoAtual(db, 'c', '2026-11-01'); expect(simularCenario(db, c, '2026-11-01')).toMatchObject({ restricao: { recursos: null, diferenca: null }, meses: expect.arrayContaining([expect.objectContaining({ renda: null, sobra: null })]) }); });

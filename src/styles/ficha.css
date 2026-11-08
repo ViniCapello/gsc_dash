@@ -1,0 +1,328 @@
+/* Antigravity: ficha do cliente (cabeçalho, abas em dois níveis, Resumo). Só o dono edita este arquivo (docs/RESPONSABILIDADES.md). */
+
+.ficha-cliente {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ficha-cliente .grade,
+.ficha-resumo-grade {
+  align-items: start;
+}
+
+.ficha-cliente .grade > * {
+  min-width: 0;
+}
+
+.ficha-cliente .cabecalho-titulo h1 {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--esp-2);
+}
+
+.ficha-cliente .faixa-relacao {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  margin-bottom: var(--esp-4);
+  overflow: hidden;
+}
+
+.ficha-cliente .faixa-relacao > div {
+  padding: var(--esp-3) var(--esp-4);
+  border-right: 1px solid var(--cor-borda);
+  min-width: 0;
+}
+
+.ficha-cliente .faixa-relacao > div:last-child {
+  border-right: none;
+}
+
+.ficha-cliente .faixa-relacao .rotulo {
+  font-size: var(--tipo-xs);
+  color: var(--cor-texto-suave);
+}
+
+.ficha-cliente .faixa-relacao .valor {
+  font-weight: 600;
+  font-size: var(--tipo-base);
+  overflow-wrap: break-word;
+}
+
+.ficha-cliente .faixa-relacao .detalhe {
+  font-size: var(--tipo-xs);
+  color: var(--cor-texto-suave);
+  margin-top: calc(var(--esp-1) / 2);
+}
+
+.ficha-fato-linha {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--esp-1) var(--esp-2);
+  margin-top: calc(var(--esp-1) / 2);
+  min-width: 0;
+}
+
+.ficha-navegacao {
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-3);
+  margin-bottom: var(--esp-4);
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ficha-barra-primaria {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--esp-2) var(--esp-4);
+  border-bottom: 1px solid var(--cor-borda);
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ficha-barra-primaria .abas-primario {
+  border-bottom: none;
+  margin-bottom: -1px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ficha-cliente label.campo.ficha-campo-mes {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--esp-2);
+  margin: 0;
+  padding: var(--esp-1) 0;
+  font-size: var(--tipo-sm);
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+
+.ficha-cliente label.campo.ficha-campo-mes > span.rotulo-campo {
+  white-space: nowrap;
+}
+
+.ficha-cliente label.campo.ficha-campo-mes input.ficha-entrada-mes {
+  width: auto;
+  max-width: 100%;
+  flex: 0 0 auto;
+  padding: var(--esp-1) var(--esp-2);
+  font-size: var(--tipo-sm);
+  line-height: 1.2;
+}
+
+.ficha-faixa-secundaria {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ficha-faixa-secundaria .abas-secundario {
+  margin-bottom: 0;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+
+.ficha-aviso-curto {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--esp-1) var(--esp-2);
+  font-size: var(--tipo-sm);
+  color: var(--cor-texto-suave);
+  margin-bottom: var(--esp-3);
+}
+
+.ficha-resumo-kpis {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.ficha-cliente .kpi .valor,
+.ficha-cliente .painel-informacao,
+.ficha-cliente .quebra {
+  overflow-wrap: break-word;
+}
+
+.ficha-cliente .aviso {
+  border: 1px solid var(--cor-borda);
+  border-left-width: 1px;
+}
+
+.ficha-cliente .aviso.negativo {
+  border-color: var(--cor-negativo);
+}
+
+.ficha-cliente .cartao.destaque {
+  border-color: var(--cor-primaria);
+  box-shadow: var(--sombra-cartao);
+}
+
+.ficha-lista-limpa {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ficha-lista-recuada {
+  margin: 0;
+  padding-left: var(--esp-4);
+}
+
+.ficha-secao-interna {
+  margin-top: var(--esp-4);
+  padding-top: var(--esp-3);
+  border-top: 1px solid var(--cor-borda);
+}
+
+.ficha-cabecalho-secao-interna {
+  margin-bottom: var(--esp-2);
+}
+
+.ficha-subtitulo-secao {
+  font-size: var(--tipo-base);
+  font-weight: 600;
+  margin: 0;
+}
+
+.ficha-titulo-ajuda {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--esp-1) var(--esp-2);
+}
+
+.ficha-titulo-ajuda .painel-informacao {
+  font-size: var(--tipo-sm);
+  font-weight: 400;
+  overflow-wrap: break-word;
+}
+
+.ficha-cliente .bloco-acoes {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--esp-1);
+}
+
+.ficha-legenda-tabela {
+  caption-side: bottom;
+  text-align: left;
+  padding: var(--esp-2);
+}
+
+.ficha-detalhes > summary {
+  cursor: pointer;
+}
+
+.ficha-alinhar-fim {
+  align-self: flex-end;
+}
+
+.ficha-coluna-inteira {
+  grid-column: 1 / -1;
+}
+
+.ficha-entrada-auto {
+  width: auto;
+}
+
+.ficha-entrada-flex {
+  width: auto;
+  flex: 1;
+}
+
+.ficha-entrada-valor {
+  width: calc(var(--esp-7) * 2 + var(--esp-5));
+}
+
+.ficha-fieldset {
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  padding: var(--esp-2) var(--esp-3);
+}
+
+.ficha-celula-progresso {
+  min-width: calc(var(--esp-7) * 3);
+}
+
+@media (max-width: 900px) {
+  .ficha-resumo-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--esp-3);
+  }
+}
+
+@media (max-width: 760px) {
+  .ficha-cliente .faixa-relacao {
+    display: flex;
+    flex-direction: column;
+    gap: var(--esp-1);
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--cor-borda);
+    border-radius: 0;
+    padding: 0 0 var(--esp-2);
+    margin-bottom: var(--esp-3);
+  }
+
+  .ficha-cliente .faixa-relacao > div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--esp-1) var(--esp-2);
+    padding: 0;
+    border: none;
+  }
+
+  .ficha-cliente .faixa-relacao .rotulo::after {
+    content: ':';
+  }
+
+  .ficha-cliente .faixa-relacao .valor {
+    font-size: var(--tipo-sm);
+  }
+
+  .ficha-cliente .faixa-relacao .detalhe {
+    margin-top: 0;
+  }
+
+  .ficha-fato-linha {
+    display: inline-flex;
+    margin-top: 0;
+  }
+
+  .ficha-barra-primaria {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ficha-barra-primaria .abas-primario {
+    width: 100%;
+    border-bottom: 1px solid var(--cor-borda);
+    margin-bottom: 0;
+  }
+
+  .ficha-barra-primaria .abas-primario button {
+    padding: var(--esp-2) var(--esp-2);
+    font-size: var(--tipo-sm);
+  }
+
+  .ficha-cliente label.campo.ficha-campo-mes {
+    justify-content: space-between;
+    padding-top: var(--esp-1);
+  }
+
+  .ficha-faixa-secundaria .abas-secundario {
+    width: 100%;
+  }
+}

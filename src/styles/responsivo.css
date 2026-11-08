@@ -1,0 +1,37 @@
+/* Claude: regras de telas médias e celular (cada dono pode mover as suas para o próprio arquivo). Só o dono edita este arquivo (docs/RESPONSABILIDADES.md). */
+/* ---------- Movimento ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .lateral { transition: transform 0.2s ease-out; }
+}
+
+/* ---------- Telas médias e celular ---------- */
+@media (max-width: 1100px) {
+  .grade-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grade-lateral { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 900px) {
+  .grade-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .agenda-semana { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .lateral { position: fixed; left: 0; top: 0; z-index: 40; transform: translateX(-100%); }
+  .lateral.aberta { transform: none; box-shadow: var(--sombra-flutuante); }
+  .lateral { width: min(86vw, 300px); }
+  .busca-topo { display: none; }
+  .topo .botao-novo span { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .rotulo-apresentacao { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .busca-lateral { display: block; padding: 0 var(--esp-1) var(--esp-4); }
+  .botao.botao-menu { display: inline-flex; }
+  .marca-topo { display: block; }
+  .grade-2, .grade-3, .grade-4, .formulario, .formulario.tres { grid-template-columns: minmax(0, 1fr); }
+  .pagina { padding: 0.75rem 0.75rem 2.5rem; }
+  .topo { padding: 0.45rem 0.75rem; }
+  /* Valores em reais não cabem em dois painéis lado a lado: no celular, um painel por linha (o Meu dia, com contagens, mantém 2×2). */
+  .faixa-kpi:not(.meu-dia-kpis) { grid-template-columns: minmax(0, 1fr); }
+  .kpi .kpi-face { padding: var(--esp-4); }
+  .meu-dia-kpis .kpi .kpi-frente .valor { font-size: var(--tipo-xl); }
+  .faixa-relacao > div { border-right: none; border-bottom: 1px solid var(--cor-borda); }
+  .agenda-dia .item-agenda { grid-template-columns: minmax(0, 1fr); }
+  .calendario .dia { min-height: 72px; }
+}
+

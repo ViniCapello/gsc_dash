@@ -1,0 +1,12 @@
+/* Entrada do CSS. A ordem dos imports é a ordem da cascata: não reordene sem comparar as telas.
+   Cada arquivo tem um dono (docs/RESPONSABILIDADES.md). */
+@import './styles/tokens.css';
+@import './styles/base.css';
+@import './styles/casca.css';
+@import './styles/componentes.css';
+@import './styles/blocos.css';
+@import './styles/paginas.css';
+@import './styles/ficha.css';
+@import './styles/relatorios.css';
+@import './styles/responsivo.css';
+@import './styles/impressao.css';

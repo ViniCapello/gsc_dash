@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-02T12:00:00-03:00",
+  "title": "Design System: GSC Dashboard",
+  "extensions": {
+    "colorMeta": {
+      "verde-vidro": { "role": "primary", "displayName": "Verde da borda do vidro", "canonical": "#2f6f69", "cssVar": "--cor-primaria", "tonalRamp": ["#163a37", "#245650", "#2f6f69", "#4a8a83", "#7fb8b1", "#a9d3cd", "#e1ecea", "#f2f7f6"] },
+      "verde-vidro-forte": { "role": "primary", "displayName": "Verde-vidro forte", "canonical": "#245650", "cssVar": "--cor-primaria-forte" },
+      "verde-vidro-suave": { "role": "primary", "displayName": "Verde-vidro suave", "canonical": "#e1ecea", "cssVar": "--cor-primaria-suave" },
+      "verde-vidro-claro": { "role": "primary", "displayName": "Verde-vidro claro (sobre grafite)", "canonical": "#7fb8b1", "cssVar": "--cor-lateral-realce" },
+      "grafite-lateral": { "role": "secondary", "displayName": "Grafite da lateral", "canonical": "#2b2d2f", "cssVar": "--cor-lateral", "tonalRamp": ["#1e2022", "#2b2d2f", "#33373a", "#3d4144", "#5c6366", "#a3aaa9", "#d9dcdb", "#eeefee"] },
+      "grafite-ativo": { "role": "secondary", "displayName": "Grafite do item ativo", "canonical": "#3d4144", "cssVar": "--cor-lateral-ativo" },
+      "texto-lateral": { "role": "secondary", "displayName": "Texto da lateral", "canonical": "#d9dcdb", "cssVar": "--cor-lateral-texto" },
+      "texto-lateral-suave": { "role": "secondary", "displayName": "Texto suave da lateral", "canonical": "#a3aaa9", "cssVar": "--cor-lateral-texto-suave" },
+      "vidro-borda": { "role": "neutral", "displayName": "Borda de vidro", "canonical": "#cfd8d6", "cssVar": "--cor-vidro-borda" },
+      "vidro-face": { "role": "neutral", "displayName": "Face do painel", "canonical": "#fbfcfc", "cssVar": "--cor-vidro-face" },
+      "vidro-verso": { "role": "neutral", "displayName": "Verso do painel", "canonical": "#f4f8f7", "cssVar": "--cor-vidro-verso" },
+      "base-cavalete": { "role": "neutral", "displayName": "Base de concreto do cavalete", "canonical": "#c9cccb", "cssVar": "--cor-base-cavalete" },
+      "n0-papel": { "role": "neutral", "displayName": "Papel", "canonical": "#ffffff", "cssVar": "--n0", "tonalRamp": ["#1e2022", "#33373a", "#5c6366", "#727a7b", "#8e9796", "#b8c0be", "#d7dcdb", "#e6e9e8", "#f5f6f6", "#eeefee", "#ffffff"] },
+      "n1-concreto": { "role": "neutral", "displayName": "Concreto claro", "canonical": "#eeefee", "cssVar": "--n1" },
+      "n2-papel-baixo": { "role": "neutral", "displayName": "Papel baixo", "canonical": "#f5f6f6", "cssVar": "--n2" },
+      "n3": { "role": "neutral", "displayName": "Neutro suave", "canonical": "#e6e9e8", "cssVar": "--n3" },
+      "n4-fio": { "role": "neutral", "displayName": "Fio", "canonical": "#d7dcdb", "cssVar": "--n4" },
+      "n5-fio-forte": { "role": "neutral", "displayName": "Fio forte", "canonical": "#b8c0be", "cssVar": "--n5" },
+      "n6": { "role": "neutral", "displayName": "Neutro 6", "canonical": "#8e9796", "cssVar": "--n6" },
+      "n7": { "role": "neutral", "displayName": "Neutro 7", "canonical": "#727a7b", "cssVar": "--n7" },
+      "n8-tinta-suave": { "role": "neutral", "displayName": "Tinta suave", "canonical": "#5c6366", "cssVar": "--n8" },
+      "n9": { "role": "neutral", "displayName": "Neutro 9", "canonical": "#33373a", "cssVar": "--n9" },
+      "n10-tinta": { "role": "neutral", "displayName": "Tinta", "canonical": "#1e2022", "cssVar": "--n10" },
+      "positivo": { "role": "semantic", "displayName": "Positivo", "canonical": "#1e7a46", "cssVar": "--cor-positivo" },
+      "positivo-suave": { "role": "semantic", "displayName": "Positivo suave", "canonical": "#e2f2e8", "cssVar": "--cor-positivo-suave" },
+      "negativo": { "role": "semantic", "displayName": "Negativo", "canonical": "#b3261e", "cssVar": "--cor-negativo" },
+      "negativo-suave": { "role": "semantic", "displayName": "Negativo suave", "canonical": "#fbe7e5", "cssVar": "--cor-negativo-suave" },
+      "alerta": { "role": "semantic", "displayName": "Alerta", "canonical": "#8a5a00", "cssVar": "--cor-alerta" },
+      "alerta-suave": { "role": "semantic", "displayName": "Alerta suave", "canonical": "#fcefcf", "cssVar": "--cor-alerta-suave" },
+      "projecao": { "role": "tertiary", "displayName": "Projeção", "canonical": "#5b4a9a", "cssVar": "--cor-projecao" },
+      "projecao-suave": { "role": "tertiary", "displayName": "Projeção suave", "canonical": "#eeeaf8", "cssVar": "--cor-projecao-suave" },
+      "estimativa": { "role": "tertiary", "displayName": "Estimativa", "canonical": "#7a5b1e", "cssVar": "--cor-estimativa" },
+      "estimativa-suave": { "role": "tertiary", "displayName": "Estimativa suave", "canonical": "#f6efe0", "cssVar": "--cor-estimativa-suave" },
+      "serie-1": { "role": "tertiary", "displayName": "Série 1 de gráfico", "canonical": "#2a78d6" },
+      "serie-2": { "role": "tertiary", "displayName": "Série 2 de gráfico", "canonical": "#eb6834" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Valor do indicador", "purpose": "Valor do painel-cavalete; 24px nos painéis de contagem do Meu dia no celular.", "cssVar": "--tipo-kpi" },
+      "headline": { "displayName": "Título da página", "purpose": "h1: título da página e nome do cliente." },
+      "title": { "displayName": "Título de cartão", "purpose": "h2 (1.27rem) e h3 (1.07rem) de cartões e modais." },
+      "body": { "displayName": "Corpo", "purpose": "Texto corrido (body)." },
+      "body-compacto": { "displayName": "Corpo compacto", "purpose": "Botões, campos, tabelas, abas.", "cssVar": "--tipo-base" },
+      "label": { "displayName": "Rótulo", "purpose": "Rótulo do indicador, trilha, subtítulo, cabeçalho de tabela.", "cssVar": "--tipo-sm" },
+      "nota": { "displayName": "Nota", "purpose": "Natureza, escopo, data-base, etiquetas e contadores.", "cssVar": "--tipo-xs" }
+    },
+    "shadows": [
+      { "name": "painel-em-pe", "value": "inset 0 1px 0 #ffffff, 0 22px 22px -20px rgba(30, 32, 34, 0.35)", "cssVar": "--sombra-painel", "purpose": "Só o painel-cavalete: fio de luz no topo e sombra de pé." },
+      { "name": "cartao", "value": "0 1px 2px rgba(30, 32, 34, 0.05)", "cssVar": "--sombra-cartao", "purpose": "Cartões e blocos de página." },
+      { "name": "flutuante", "value": "0 14px 32px rgba(30, 32, 34, 0.2)", "cssVar": "--sombra-flutuante", "purpose": "Menus, modal, aviso Desfazer, gaveta no celular." }
+    ],
+    "motion": [
+      { "name": "virar-painel", "value": "transform 360ms cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Rotação em Y do painel-cavalete para o verso; nenhuma com prefers-reduced-motion." },
+      { "name": "gaveta-lateral", "value": "transform 0.2s ease-out", "purpose": "Lateral desliza como gaveta no celular; só sem reduzir movimento." }
+    ],
+    "breakpoints": [
+      { "name": "medio", "value": "1100px" },
+      { "name": "estreito", "value": "900px" },
+      { "name": "celular", "value": "760px" }
+    ],
+    "layers": [
+      { "name": "topo", "value": "20" },
+      { "name": "gaveta-lateral", "value": "40" },
+      { "name": "modal", "value": "50", "cssVar": "--camada-modal" },
+      { "name": "aviso-desfazer", "value": "60" },
+      { "name": "menu-acoes", "value": "70", "cssVar": "--camada-menu" }
+    ],
+    "layout": { "lateral": "236px", "topo": "56px", "paginaMax": "1320px", "logo": "140px" }
+  },
+  "components": [
+    {
+      "name": "Botão primário",
+      "kind": "button",
+      "refersTo": "button-primario",
+      "description": "A ação principal do contexto, uma por vez.",
+      "html": "<button class=\"ds-botao ds-primario\">Registrar conversa</button>",
+      "css": ".ds-botao { display: inline-flex; align-items: center; gap: 4px; font: 14px/1.3 'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif; padding: 8px 12px; border-radius: 4px; border: 1px solid var(--cor-borda-forte, #b8c0be); background: var(--cor-superficie, #ffffff); color: var(--cor-texto, #1e2022); cursor: pointer; white-space: nowrap; } .ds-primario { background: var(--cor-primaria, #2f6f69); border-color: var(--cor-primaria, #2f6f69); color: #ffffff; } .ds-primario:hover { background: var(--cor-primaria-forte, #245650); border-color: var(--cor-primaria-forte, #245650); } .ds-botao:focus-visible { outline: 3px solid var(--cor-foco, #2f6f69); outline-offset: 2px; }"
+    },
+    {
+      "name": "Botão padrão",
+      "kind": "button",
+      "refersTo": "button-padrao",
+      "description": "Ação secundária com contorno; pressionado vira verde suave.",
+      "html": "<button class=\"ds-botao\">Criar tarefa</button> <button class=\"ds-botao\" aria-pressed=\"true\">Mês</button>",
+      "css": ".ds-botao { display: inline-flex; align-items: center; gap: 4px; font: 14px/1.3 'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif; padding: 8px 12px; border-radius: 4px; border: 1px solid var(--cor-borda-forte, #b8c0be); background: var(--cor-superficie, #ffffff); color: var(--cor-texto, #1e2022); cursor: pointer; white-space: nowrap; } .ds-botao:hover { background: var(--cor-superficie-2, #f5f6f6); border-color: var(--cor-texto-suave, #5c6366); } .ds-botao[aria-pressed='true'] { background: var(--cor-primaria-suave, #e1ecea); border-color: var(--cor-primaria, #2f6f69); color: var(--cor-primaria-forte, #245650); font-weight: 600; } .ds-botao:focus-visible { outline: 3px solid var(--cor-foco, #2f6f69); outline-offset: 2px; }"
+    },
+    {
+      "name": "Painel-cavalete",
+      "kind": "custom",
+      "refersTo": "painel-cavalete",
+      "description": "Indicador em pé sobre a base de concreto; o ⓘ vira para o verso com a procedência.",
+      "html": "<div class=\"ds-kpi\"><div class=\"ds-kpi-face\"><div class=\"ds-kpi-rotulo\">Patrimônio líquido</div><button class=\"ds-kpi-info\" aria-label=\"Ver o verso de Patrimônio líquido\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 11v5M12 8v.01\"/></svg></button><div class=\"ds-kpi-valor\">R$ 2.410.000</div><div class=\"ds-kpi-nota\"><span class=\"ds-natureza\">Cadastrado</span> · Data-base 02/11/2026</div></div></div>",
+      "css": ".ds-kpi { position: relative; max-width: 280px; margin-bottom: 18px; font-family: 'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif; } .ds-kpi::after { content: ''; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); width: 46px; height: 10px; background: var(--cor-base-cavalete, #c9cccb); } .ds-kpi-face { position: relative; padding: 24px; background: var(--cor-vidro-face, #fbfcfc); border: 1px solid var(--cor-vidro-borda, #cfd8d6); border-radius: 4px; box-shadow: var(--sombra-painel, inset 0 1px 0 #ffffff, 0 22px 22px -20px rgba(30, 32, 34, 0.35)); color: var(--cor-texto, #1e2022); } .ds-kpi-rotulo { font-size: 13px; color: var(--cor-texto-suave, #5c6366); padding-right: 32px; } .ds-kpi-info { position: absolute; top: 12px; right: 12px; min-width: 32px; min-height: 32px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid transparent; background: transparent; border-radius: 4px; color: inherit; cursor: pointer; } .ds-kpi-info:hover { background: var(--cor-neutro-suave, #e6e9e8); } .ds-kpi-info:focus-visible { outline: 2px solid var(--cor-foco, #2f6f69); outline-offset: 2px; } .ds-kpi-valor { font-size: 28px; font-weight: 600; margin-top: 8px; letter-spacing: -0.015em; font-variant-numeric: tabular-nums; } .ds-kpi-nota { font-size: 12px; color: var(--cor-texto-suave, #5c6366); margin-top: 4px; } .ds-natureza { display: inline-block; font-size: 12px; font-weight: 600; border: 1px solid var(--n5, #b8c0be); border-radius: 999px; padding: 0 4px; }"
+    },
+    {
+      "name": "Cartão",
+      "kind": "card",
+      "refersTo": "cartao",
+      "description": "Contêiner comum de conteúdo; quase plano, sem a sombra em pé.",
+      "html": "<section class=\"ds-cartao\"><h3 class=\"ds-cartao-titulo\">Composição do patrimônio</h3><p class=\"ds-cartao-sub\">Valores na data-base</p></section>",
+      "css": ".ds-cartao { background: var(--cor-superficie, #ffffff); border: 1px solid var(--cor-borda, #d7dcdb); border-radius: 6px; padding: 16px; box-shadow: var(--sombra-cartao, 0 1px 2px rgba(30, 32, 34, 0.05)); font-family: 'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif; color: var(--cor-texto, #1e2022); } .ds-cartao-titulo { margin: 0; font-size: 1.07rem; font-weight: 600; line-height: 1.25; } .ds-cartao-sub { margin: 2px 0 0; font-size: 13px; color: var(--cor-texto-suave, #5c6366); }"
+    },
+    {
+      "name": "Campo",
+      "kind": "input",
+      "refersTo": "campo",
+      "description": "Rótulo acima, contorno fio forte, foco verde-vidro.",
+      "html": "<label class=\"ds-campo\"><span>Buscar cliente</span><input placeholder=\"Buscar cliente (Ctrl+K)\"></label>",
+      "css": ".ds-campo { display: flex; flex-direction: column; gap: 4px; font: 500 14px 'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif; color: var(--cor-texto-suave, #5c6366); max-width: 280px; } .ds-campo input { font: 400 14px 'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif; border: 1px solid var(--cor-borda-forte, #b8c0be); border-radius: 4px; padding: 8px; background: var(--cor-superficie, #ffffff); color: var(--cor-texto, #1e2022); caret-color: var(--cor-primaria, #2f6f69); } .ds-campo input:focus-visible { outline: 3px solid var(--cor-foco, #2f6f69); outline-offset: 2px; }"
+    },
+    {
+      "name": "Etiqueta e natureza",
+      "kind": "chip",
+      "refersTo": "etiqueta",
+      "description": "Pílulas de estado e de natureza do dado; borda carrega o significado.",
+      "html": "<span class=\"ds-etiqueta\">Ativo</span> <span class=\"ds-etiqueta ds-alerta\">Hoje</span> <span class=\"ds-nat ds-estimativa\">Estimativa</span> <span class=\"ds-nat ds-projecao\">Projeção</span>",
+      "css": ".ds-etiqueta { display: inline-flex; align-items: center; border-radius: 999px; padding: 1px 8px; font: 600 12px 'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif; background: var(--cor-neutro-suave, #e6e9e8); color: var(--cor-texto-suave, #5c6366); } .ds-alerta { background: var(--cor-alerta-suave, #fcefcf); color: var(--cor-alerta, #8a5a00); } .ds-nat { display: inline-block; border-radius: 999px; padding: 0 4px; font: 600 12px/1.5 'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif; border: 1px solid; } .ds-estimativa { color: var(--cor-estimativa, #7a5b1e); border-style: dashed; background: var(--cor-estimativa-suave, #f6efe0); } .ds-projecao { color: var(--cor-projecao, #5b4a9a); border-style: dotted; background: var(--cor-projecao-suave, #eeeaf8); }"
+    },
+    {
+      "name": "Lateral",
+      "kind": "nav",
+      "refersTo": "lateral",
+      "description": "Navegação grafite com ícones de traço; ativo em grafite mais claro e ícone verde-vidro claro.",
+      "html": "<nav class=\"ds-lateral\"><a href=\"#\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2\"/></svg>Meu dia</a><a href=\"#\" aria-current=\"page\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2.5 20c0-3.6 2.9-6.5 6.5-6.5s6.5 2.9 6.5 6.5\"/></svg>Clientes</a><a href=\"#\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M3.5 5h17l-6.5 7.5v6l-4 2v-8z\"/></svg>Funil</a></nav>",
+      "css": ".ds-lateral { width: 236px; padding: 24px 12px; background: var(--cor-lateral, #2b2d2f); display: flex; flex-direction: column; gap: 2px; font: 500 15px 'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif; } .ds-lateral a { display: flex; align-items: center; gap: 8px; padding: 0.55rem 12px; border-radius: 6px; color: var(--cor-lateral-texto, #d9dcdb); text-decoration: none; } .ds-lateral a:hover { background: rgba(255, 255, 255, 0.06); color: #ffffff; } .ds-lateral a[aria-current='page'] { background: var(--cor-lateral-ativo, #3d4144); color: #ffffff; font-weight: 600; } .ds-lateral a[aria-current='page'] svg { color: var(--cor-lateral-realce, #7fb8b1); } .ds-lateral a:focus-visible { outline: 3px solid var(--cor-lateral-realce, #7fb8b1); outline-offset: 2px; }"
+    },
+    {
+      "name": "Abas primárias",
+      "kind": "nav",
+      "refersTo": "abas",
+      "description": "Abas da ficha (Resumo, Finanças, Relacionamento), sublinhado verde-vidro no ativo.",
+      "html": "<div class=\"ds-abas\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\">Resumo</button><button role=\"tab\" aria-selected=\"false\">Finanças</button><button role=\"tab\" aria-selected=\"false\">Relacionamento</button></div>",
+      "css": ".ds-abas { display: flex; gap: 2px; border-bottom: 1px solid var(--cor-borda, #d7dcdb); font-family: 'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif; } .ds-abas button { background: none; border: none; border-bottom: 2px solid transparent; border-radius: 4px 4px 0 0; padding: 8px 12px; min-height: 32px; font-size: 14px; color: var(--cor-texto-suave, #5c6366); cursor: pointer; } .ds-abas button:hover { color: var(--cor-texto, #1e2022); } .ds-abas button[aria-selected='true'] { border-bottom-color: var(--cor-primaria, #2f6f69); color: var(--cor-primaria-forte, #245650); font-weight: 600; } .ds-abas button:focus-visible { outline: 2px solid var(--cor-foco, #2f6f69); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Cavaletes de cristal",
+    "overview": "O painel empresta a expografia de Lina Bo Bardi no MASP: cada indicador é uma obra em pé num cavalete de vidro, sozinho, legível de longe, e a procedência (regra, data-base, origem) mora no verso do painel. A casca é a sala do museu: uma lateral grafite com o logo em metal, um chão de concreto claro e, sobre ele, painéis brancos de borda esverdeada, com um fio de luz no topo e uma sombra que os deixa de pé sobre uma pequena base de concreto.\n\nÉ uma tela de trabalho (modo \"operar\"), densa mas calma: o mundo entra por tipo, paleta, densidade e um único movimento-assinatura (o painel que vira). Navegação, tabelas, formulários e modais continuam convencionais. O verde da borda do vidro é o único acento e aparece só onde há ação principal, seleção ou foco; cor de estado aparece só onde significa algo, sempre com texto ou sinal ao lado. Recusa confirmada: o painel de fintech com cartões iguais e azul de marca, e o creme editorial que a versão anterior usava.",
+    "keyCharacteristics": [
+      "Lateral grafite, chão de concreto, painéis de vidro: três planos de profundidade, sempre nessa ordem.",
+      "Um acento verde-vidro, raro e funcional.",
+      "Números tabulares em IBM Plex Sans; o valor do indicador é o maior texto da tela de trabalho.",
+      "Cantos quase retos (4–8px); pílula só em etiquetas.",
+      "Procedência sempre ao alcance: natureza do dado na frente, regra e data-base no verso."
+    ],
+    "rules": [
+      { "name": "The Escala Única Rule", "body": "Todo cinza vem de `--n0` a `--n10` ou de um token que aponta para eles. Nenhum cinza avulso.", "section": "colors" },
+      { "name": "The Acento Raro Rule", "body": "O verde-vidro marca ação principal, seleção e foco, e nada mais. Uma tela tem um botão primário por contexto.", "section": "colors" },
+      { "name": "The Pilar Ausente Rule", "body": "O vermelho dos pilares do MASP não entra na tela de trabalho: o vermelho pertence aos valores negativos.", "section": "colors" },
+      { "name": "The Estado Com Palavra Rule", "body": "Positivo, negativo e alerta aparecem sempre junto de texto ou sinal (+, −, \"Parcial\"); no texto corrido, cor sem pílula; a pílula fica para a exceção principal da linha.", "section": "colors" },
+      { "name": "The Número Tabular Rule", "body": "Todo valor monetário, data e contagem usa `font-variant-numeric: tabular-nums`; em tabela, alinhado à direita e sem quebra.", "section": "typography" },
+      { "name": "The Valor Manda Rule", "body": "Nada na tela de trabalho é maior que o valor do indicador, exceto o título da página.", "section": "typography" },
+      { "name": "The Só o Cavalete Fica de Pé Rule", "body": "A sombra \"em pé\" e a base de concreto pertencem ao indicador. Um cartão comum nunca as usa.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do tirar todo cinza da escala `--n0`–`--n10` e todo espaço de `--esp-1`–`--esp-7`.",
+      "Do usar o painel-cavalete para os indicadores principais, com natureza e data-base na frente e a regra no verso.",
+      "Do reservar o verde-vidro para ação principal, seleção e foco; sobre o grafite, usar o verde-vidro claro.",
+      "Do escrever números com algarismos tabulares e alinhar valores à direita em tabelas.",
+      "Do acompanhar toda cor de estado de texto ou sinal, e marcar estimativa e projeção pelo estilo da borda além da cor.",
+      "Do respeitar \"reduzir movimento\": o painel vira sem animação."
+    ],
+    "donts": [
+      "Don't usar azul de marca nem cartões iguais de fintech; o azul existe só como série de gráfico.",
+      "Don't voltar ao fundo creme editorial; o chão é o concreto `#eeefee`.",
+      "Don't usar o vermelho dos pilares do MASP como acento; vermelho é valor negativo.",
+      "Don't dar a sombra \"em pé\" ou a base de concreto a cartões comuns.",
+      "Don't arredondar além de 8px fora das pílulas.",
+      "Don't pôr rótulo em caixa alta com espaçamento largo acima de títulos ou abas."
+    ]
+  }
+}

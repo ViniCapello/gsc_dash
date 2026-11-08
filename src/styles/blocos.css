@@ -1,0 +1,55 @@
+/* Codex: blocos de src/ui/blocos. Só o dono edita este arquivo (docs/RESPONSABILIDADES.md). */
+/* ---------- Linha do tempo ---------- */
+.linha-tempo { list-style: none; padding: 0; margin: 0; }
+.linha-tempo li { border-bottom: 1px solid var(--cor-borda); padding: var(--esp-2) 0 var(--esp-4); }
+.linha-tempo li:last-child { border-bottom: none; }
+.linha-tempo .linha-tempo-tipo { display: inline-flex; align-items: center; gap: var(--esp-1); font-weight: 600; }
+.linha-tempo .linha-tempo-tipo::before { content: ''; width: var(--esp-2); height: var(--esp-2); border-radius: var(--raio-pilula); background: currentColor; flex-shrink: 0; }
+.linha-tempo .contato .linha-tempo-tipo { color: var(--cor-positivo); }
+.linha-tempo .planejado .linha-tempo-tipo { color: var(--cor-primaria); }
+.linha-tempo .nota .linha-tempo-tipo { color: var(--cor-alerta); }
+.linha-tempo li.cancelado { opacity: 0.7; }
+.linha-tempo .meta-item { font-size: var(--tipo-xs); color: var(--cor-texto-suave); display: flex; gap: var(--esp-2); flex-wrap: wrap; align-items: center; }
+
+/* ---------- Ações e formulários ---------- */
+.bloco-acoes { display: flex; align-items: center; justify-content: flex-end; gap: var(--esp-1); }
+.formulario-grupo { min-width: 0; border: calc(var(--esp-1) / 4) solid var(--cor-borda); border-radius: var(--raio-pequeno); padding: var(--esp-2) var(--esp-3); }
+.formulario-linha-inicio { align-items: flex-start; }
+.formulario-linha-inicio > .campo { min-width: 0; flex: 1; }
+.formulario-check-final { align-self: end; }
+.modelo-duplicado { color: var(--cor-alerta); }
+.detalhe-evento-dados { margin: 0; }
+
+/* ---------- Tarefas ---------- */
+.tarefa-prazo { gap: var(--esp-1); }
+.tarefa-prazo .num { white-space: nowrap; }
+.tarefas-rolagem { container: tarefas / inline-size; min-width: 0; max-width: 100%; border: none; border-radius: 0; }
+.tabela-tarefas { table-layout: auto; }
+.tabela-tarefas th:first-child { width: 28%; }
+.tabela-tarefas th.acoes { width: calc(var(--esp-7) * 3); }
+.tabela-tarefas td { min-width: 0; overflow-wrap: break-word; word-break: normal; }
+.tabela-tarefas td.tarefa-identificacao { max-width: 0; }
+.tabela-tarefas .tarefa-titulo { overflow-wrap: normal; word-break: normal; }
+.tarefa-titulo { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tabela-tarefas .tarefa-resumo { display: none; }
+
+@container tarefas (width < 760px) {
+  .tabela-tarefas { display: block; }
+  /* Cabeçalhos preservados para leitores de tela na apresentação compacta. */
+  .tabela-tarefas thead { position: absolute; width: calc(var(--esp-1) / 4); height: calc(var(--esp-1) / 4); margin: calc(var(--esp-1) / -4); padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .tabela-tarefas tbody { display: block; }
+  .tabela-tarefas tbody tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding: var(--esp-3); gap: var(--esp-1) var(--esp-2); border-bottom: calc(var(--esp-1) / 4) solid var(--cor-borda); }
+  .tabela-tarefas tbody tr:last-child { border-bottom: none; }
+  .tabela-tarefas tbody td { padding: 0; border-bottom: none; }
+  .tabela-tarefas td.tarefa-identificacao { grid-area: 1 / 1; max-width: none; }
+  .tabela-tarefas .tarefa-detalhe, .tabela-tarefas .tarefa-coluna { display: none; }
+  .tabela-tarefas td.acoes { grid-area: 1 / 2; }
+  .tabela-tarefas .tarefa-resumo { display: block; grid-area: 2 / 1 / auto / -1; color: var(--cor-texto-suave); font-size: var(--tipo-xs); white-space: normal; overflow-wrap: normal; }
+  .tarefa-resumo-itens { display: flex; flex-wrap: wrap; gap: var(--esp-1) var(--esp-3); overflow: hidden; }
+  .tarefa-resumo-itens > span { position: relative; display: inline-flex; align-items: baseline; white-space: nowrap; }
+  /* O separador ocupa o intervalo; no início de uma linha fica fora da área visível. */
+  .tarefa-resumo-itens > span + span::before { content: '·'; position: absolute; left: calc(-1 * var(--esp-3)); width: var(--esp-3); text-align: center; }
+  .tarefa-resumo a { color: inherit; }
+  .tarefa-resumo .tarefa-prazo { display: inline-flex; flex-wrap: nowrap; vertical-align: baseline; }
+}
+
